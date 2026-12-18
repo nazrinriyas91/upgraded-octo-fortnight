@@ -1,0 +1,15 @@
+# Python / Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Streamlit / Local Artifacts
+.streamlit/secrets.toml
+*.log
+
+.env
+.env.*
+!.env.example

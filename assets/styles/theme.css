@@ -1,0 +1,194 @@
+/* VANTAGE Dark Esports Theme */
+:root {
+    --vantage-bg: #0B101B;
+    --vantage-surface: #121A2A;
+    --vantage-surface-elevated: #172236;
+    --vantage-border: #24324B;
+    --vantage-cyan: #00AEEF;
+    --vantage-red: #FF4655;
+    --vantage-amber: #F59E0B;
+    --vantage-emerald: #10B981;
+    --vantage-text: #E6EDF7;
+    --vantage-muted: #93A4C3;
+}
+
+.stApp {
+    background: radial-gradient(circle at 12% 0%, #13223A 0%, #0B101B 48%);
+    color: var(--vantage-text);
+}
+
+/* Header Brand Bar */
+.vantage-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    margin-bottom: 14px;
+    background: linear-gradient(135deg, rgba(18, 26, 42, 0.96), rgba(14, 24, 42, 0.92));
+    border: 1px solid var(--vantage-border);
+    border-left: 4px solid var(--vantage-cyan);
+    border-radius: 10px;
+}
+
+.vantage-brand-title {
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.vantage-brand-sub {
+    font-size: 0.85rem;
+    color: var(--vantage-muted);
+    margin: 2px 0 0 0;
+}
+
+/* Provenance Banners */
+.provenance-banner {
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 0.88rem;
+}
+
+.provenance-demo {
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(245, 158, 11, 0.55);
+    color: #FDE68A;
+}
+
+.provenance-verified {
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.55);
+    color: #A7F3D0;
+}
+
+.provenance-pill {
+    font-weight: 700;
+    font-size: 0.74rem;
+    letter-spacing: 0.08em;
+    padding: 3px 10px;
+    border-radius: 999px;
+    text-transform: uppercase;
+}
+
+.pill-demo {
+    background: rgba(245, 158, 11, 0.25);
+    color: #FCD34D;
+    border: 1px solid rgba(245, 158, 11, 0.6);
+}
+
+.pill-verified {
+    background: rgba(16, 185, 129, 0.25);
+    color: #6EE7B7;
+    border: 1px solid rgba(16, 185, 129, 0.6);
+}
+
+/* KPI Cards */
+.kpi-card {
+    background: linear-gradient(180deg, #141E30 0%, #101827 100%);
+    border: 1px solid var(--vantage-border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    height: 100%;
+    transition: border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+    border-color: rgba(0, 174, 239, 0.55);
+}
+
+.kpi-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--vantage-muted);
+    margin-bottom: 6px;
+}
+
+.kpi-value {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+}
+
+.kpi-sub {
+    font-size: 0.78rem;
+    color: var(--vantage-cyan);
+    margin-top: 6px;
+}
+
+/* Insight Cards */
+.insight-card {
+    background: #121A2A;
+    border: 1px solid var(--vantage-border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+}
+
+.insight-positive {
+    border-left: 4px solid var(--vantage-emerald);
+}
+
+.insight-warning {
+    border-left: 4px solid var(--vantage-amber);
+}
+
+.insight-info {
+    border-left: 4px solid var(--vantage-cyan);
+}
+
+.insight-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--vantage-muted);
+    margin-bottom: 4px;
+}
+
+.insight-badge {
+    background: rgba(0, 174, 239, 0.16);
+    color: #7DD3FC;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.insight-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    margin: 2px 0 6px 0;
+}
+
+.insight-body {
+    font-size: 0.88rem;
+    color: #CBD5E1;
+    line-height: 1.45;
+}
+
+/* Section Headers */
+.section-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #F1F5F9;
+    letter-spacing: 0.03em;
+    margin: 8px 0 10px 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(36, 50, 75, 0.8);
+}
